@@ -23,5 +23,24 @@ const RECIPES = [
       "Spread in a shallow, greased 1½-quart baking dish. Bake in a preheated 350°F oven for 20 minutes.",
       "Cover with marshmallows; bake 10–15 additional minutes, or until the marshmallows are melted and lightly browned."
     ]
+  },
+  {
+    id: "green-bean-casserole",
+    title: "French's Green Bean Casserole",
+    category: "Side dishes",
+    note: "The classic holiday side dish, from the French's Crispy Fried Onions package.",
+    details: ["5 min prep", "35 min cooking", "350°F oven", "1½-quart baking dish"],
+    ingredients: [
+      "1 can (10½ oz.) Campbell's Condensed Cream of Mushroom Soup",
+      "¾ cup milk",
+      "⅛ teaspoon McCormick Pure Ground Black Pepper",
+      "4 cups cooked cut green beans (fresh, frozen, or canned)",
+      "1⅓ cups French's Crispy Fried Onions, divided"
+    ],
+    directions: [
+      "Combine the soup, milk, and black pepper in a 1½-quart baking dish. Stir in the green beans and ⅔ cup of the crispy fried onions.",
+      "Bake at 350°F for 30 minutes, or until hot. Stir.",
+      "Sprinkle the remaining ⅔ cup of crispy fried onions over the casserole. Bake for another 5 minutes, or until the onions are golden brown."
+    ]
   }
 ];
