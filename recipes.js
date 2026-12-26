@@ -42,5 +42,30 @@ const RECIPES = [
       "Bake at 350°F for 30 minutes, or until hot. Stir.",
       "Sprinkle the remaining ⅔ cup of crispy fried onions over the casserole. Bake for another 5 minutes, or until the onions are golden brown."
     ]
+  },
+  {
+    id: "mac-and-jeezy",
+    title: "Mac and Jeezy",
+    category: "Side dishes",
+    note: "Baked macaroni and cheese with cottage cheese, sharp cheddar, and sour cream.",
+    details: ["4 servings", "350°F oven (180°C)", "2-quart baking dish", "45 min baking"],
+    ingredients: [
+      "8 oz. elbow macaroni (1 package)",
+      "2 cups cream-style or small-curd cottage cheese",
+      "2 cups shredded sharp cheddar cheese, plus extra for topping",
+      "8 oz. sour cream (1 carton)",
+      "1 egg, lightly beaten",
+      "1 teaspoon salt",
+      "1 tablespoon coconut oil",
+      "Paprika, to garnish"
+    ],
+    directions: [
+      "Cook the macaroni until al dente, following the package instructions. Drain and rinse with cold water.",
+      "Preheat the oven to 350°F (180°C).",
+      "Mix the cottage cheese, cheddar, sour cream, egg, and salt in a bowl. Fold in the macaroni.",
+      "Grease a 2-quart (2-liter) casserole dish with the coconut oil.",
+      "Transfer the mixture to the casserole dish and add a topping of extra cheddar and paprika.",
+      "Bake for 45 minutes."
+    ]
   }
 ];
