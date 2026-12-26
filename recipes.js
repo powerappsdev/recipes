@@ -67,5 +67,35 @@ const RECIPES = [
       "Transfer the mixture to the casserole dish and add a topping of extra cheddar and paprika.",
       "Bake for 45 minutes."
     ]
+  },
+  {
+    id: "lucy-buffetts-oyster-dressing",
+    title: "Lucy Buffett’s Oyster Dressing",
+    category: "Side dishes",
+    note: "Cornbread and toasted bread dressing with Gulf oysters, fresh herbs, and a touch of hot sauce.",
+    details: ["8–10 servings", "1 hour 15 minutes", "350°F oven", "9 × 13-inch baking dish"],
+    ingredients: [
+      "12 tablespoons (1½ sticks) unsalted butter, divided, plus more for baking dish",
+      "1 (8-inch-square) baked and cooled cornbread, preferably on the sweet side",
+      "15 slices white or wheat bread, toasted and cooled",
+      "½ large white onion, finely chopped",
+      "2 celery ribs, finely chopped",
+      "½ large green bell pepper, finely chopped",
+      "½ cup chicken broth, plus more as needed",
+      "2 dozen freshly shucked or jarred oysters, preferably Gulf oysters, drained and coarsely chopped (reserve the oyster liquor)",
+      "¼ cup freshly squeezed lemon juice",
+      "1 tablespoon hot sauce, preferably Crystal",
+      "¼ cup fresh flat-leaf parsley, finely chopped",
+      "1 tablespoon fresh sage, finely chopped, or 1 teaspoon ground sage",
+      "1½ teaspoons truffle salt or sea salt",
+      "½ teaspoon ground white pepper"
+    ],
+    directions: [
+      "Preheat the oven to 350°F. Butter a 9 × 13-inch baking dish.",
+      "Crumble the cornbread into a large bowl. Tear the toasted white or wheat bread into very small pieces and toss with the cornbread.",
+      "Melt 8 tablespoons of butter in a large sauté pan over medium heat. Add the onion, celery, and bell pepper; sauté for 3 minutes, stirring occasionally. Cover and cook, stirring occasionally, until the vegetables are almost translucent, 5–6 minutes. Uncover, add the broth, and scrape up any browned bits from the pan while cooking for 2–3 minutes. Cook for 1 more minute, remove from heat, and stir into the bread mixture.",
+      "In a medium bowl, combine the oysters, lemon juice, hot sauce, parsley, sage, salt, and white pepper. Stir well into the bread mixture. If the dressing seems too dry, add a little reserved oyster liquor and up to ½ cup more chicken broth; the mixture should be very moist.",
+      "Pour the dressing into the buttered baking dish. Cut the remaining 4 tablespoons of butter into small pieces and scatter them over the dressing. Bake for 40–45 minutes, until the top and sides are browned."
+    ]
   }
 ];
